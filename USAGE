@@ -1,0 +1,4 @@
+V=6.5.3
+export PATH=${HOME}/.config/env/qt/${V}/gcc_64/bin:$PATH
+qmake gui.pro
+make
